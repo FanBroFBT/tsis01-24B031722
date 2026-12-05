@@ -1,4 +1,4 @@
-URL: https://
+URL: https://rollanbuzhigitov.kesug.com
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required (has_auth: false, no login on this site)
+Known limitations: InfinityFree free hosting may have occasional slow response times; no backend/server-side scripting is used beyond static file hosting.

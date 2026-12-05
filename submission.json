@@ -2,12 +2,15 @@
   "student_id": "24B031722",
   "full_name": "Buzhigitov Rollan",
   "group": "Tue, 13 - 16",
-  "site_url": "https://",
+  "site_url": "https://rollanbuzhigitov.kesug.com",
   "repo_url": "https://github.com/FanBroFBT/tsis01-24B031722",
   "release_tag": "v1.0",
   "vibe_platform": "Claude",
   "vibe_project_url": "",
   "languages": ["kk", "ru", "en"],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Language switching requires JavaScript; with JavaScript disabled the page still shows readable English fallback text, but the KK/RU buttons do not change it.",
+    "Free InfinityFree hosting may occasionally be slow or briefly unavailable."
+  ]
 }

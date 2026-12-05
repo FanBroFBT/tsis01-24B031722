@@ -6,7 +6,7 @@
 - Group: Tue, 13 - 16
 
 ## Links
-- Public website: https://TBD-after-deploy (InfinityFree subdomain, HTTPS)
+- Public website: https://rollanbuzhigitov.kesug.com (InfinityFree subdomain, HTTPS)
 - Repository: https://github.com/FanBroFBT/tsis01-24B031722
 - Final release tag: v1.0
 

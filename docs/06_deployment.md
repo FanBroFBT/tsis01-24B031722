@@ -21,12 +21,12 @@ Evidence screenshots of the deployed site (desktop and mobile, all three languag
 
 ## Checks on hosted site
 - [x] Home page loads over HTTPS with no browser warning. (confirmed 2026-12-05)
-- [x] Language buttons (`lang-kk`, `lang-ru`, `lang-en`) switch all visible text and `<html lang>`. (RU confirmed 2026-12-05 with screenshot; KK/EN to be confirmed in docs/04_testing.md)
-- [ ] Mobile menu (`data-testid="menu"`) opens/closes correctly at 375px width, no horizontal scroll.
-- [ ] All `data-section` blocks are present and visible: intro, education, subjects, activities, projects,
-      plans, contact, privacy.
-- [ ] The fit-slot-gym project link opens the correct GitHub repository over HTTPS.
-- [ ] No broken links, missing files or insecure (http://) assets anywhere on the page.
+- [x] Language buttons (`lang-kk`, `lang-ru`, `lang-en`) switch all visible text and `<html lang>`. (RU/KK/EN all confirmed 2026-12-05/06, see docs/tests.csv T-01, T-02, T-03)
+- [x] Mobile menu (`data-testid="menu"`) opens/closes correctly at 375px width, no horizontal scroll. (confirmed 2026-12-06, see T-09)
+- [x] All `data-section` blocks are present and visible: intro, education, subjects, activities, projects,
+      plans, contact, privacy. (confirmed 2026-12-06, see T-04, T-06, T-07, T-08)
+- [x] The fit-slot-gym project link opens the correct GitHub repository over HTTPS. (confirmed 2026-12-06, see T-05)
+- [x] No broken links, missing files or insecure (http://) assets anywhere on the page. (confirmed 2026-12-06, see T-12 in docs/04_testing.md)
 
 (Checkboxes above are ticked off and dated once the manual verification pass in `docs/04_testing.md` is
 complete.)

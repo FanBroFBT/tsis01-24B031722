@@ -32,12 +32,12 @@ in the `actual` / `date` columns of `tests.csv` for T-17, plus any extra notes b
 happened.
 
 ## Defects and corrections
-(To be filled in as real defects are found while running the tests above. Format: defect found -> file(s)
-changed -> commit that fixes it -> re-test result.)
+All 17 tests (T-01 through T-17) were executed on the live site at https://rollanbuzhigitov.kesug.com on
+2026-12-05/06 and passed.
 
 | Defect found | Fix | Commit | Re-test result |
 | --- | --- | --- | --- |
-| *(none logged yet — update this table once T-01 through T-17 have been run)* | | | |
+| During T-12, DevTools initially showed a "1 issue" badge in Console/Issues; investigation traced this to the uBlock Origin Lite browser extension blocking a request, not to a defect in the site itself. No real 404s or mixed-content (http://) requests were found in the Network tab. | No site defect to fix. As an unrelated, minor best-practice cleanup, added `<link rel="icon" href="data:,">` to `src/index.html` to stop the browser from requesting a non-existent favicon. | *(to be filled in with the commit hash once pushed)* | T-12 result: PASS |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 - **HTTPS:** the site is only ever accessed via `https://rollanbuzhigitov.kesug.com`; InfinityFree provides

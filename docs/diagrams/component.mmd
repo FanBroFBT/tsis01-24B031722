@@ -1,0 +1,25 @@
+%% Component diagram - static multilingual site, client-side only
+graph TB
+  subgraph Browser["Visitor's browser"]
+    HTML["index.html\n(semantic sections, data-section / data-testid markers)"]
+    CSS["styles.css\n(layout, responsive breakpoints, theme)"]
+    JS["app.js\n(language switcher, mobile menu toggle)"]
+    I18N["i18n/*.json\n(kk.json, ru.json, en.json - all UI strings)"]
+    ASSETS["assets/\n(profile photo, Heroicons SVGs, font files)"]
+  end
+
+  HTML --> CSS
+  HTML --> JS
+  JS --> I18N
+  JS -->|sets| HTMLLANG["<html lang> attribute"]
+  HTML --> ASSETS
+
+  subgraph Hosting["InfinityFree (static hosting, HTTPS)"]
+    HTDOCS["htdocs/ = contents of src/"]
+  end
+
+  HTML -.deployed as.-> HTDOCS
+  CSS -.deployed as.-> HTDOCS
+  JS -.deployed as.-> HTDOCS
+  I18N -.deployed as.-> HTDOCS
+  ASSETS -.deployed as.-> HTDOCS

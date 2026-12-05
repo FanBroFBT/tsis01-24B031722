@@ -1,0 +1,23 @@
+%% Low-fidelity desktop wireframe (approx. 1280px width), represented as a block layout
+graph TD
+  subgraph Header["Header (sticky)"]
+    direction LR
+    LOGO["Name / Logo"] --- NAV["Nav: Education | Subjects | Activities | Projects | Plans | Contact"] --- LANG["[KK] [RU] [EN]"]
+  end
+  subgraph Hero["Hero / intro section"]
+    direction LR
+    PHOTO["Profile photo"] --- TEXT["Short intro text + tagline"]
+  end
+  subgraph Main["Main content (stacked sections, 2-column where useful)"]
+    direction TB
+    EDU["Education timeline"]
+    SUB["Subjects grid (5 cards)"]
+    ACT["Activities grid (4 cards w/ icons)"]
+    PRJ["Projects card: fit-slot-gym + link"]
+    PLN["Plans statement block"]
+  end
+  subgraph Footer["Footer"]
+    direction LR
+    CONTACT["Contact: email"] --- PRIVACY["Privacy statement"]
+  end
+  Header --> Hero --> Main --> Footer

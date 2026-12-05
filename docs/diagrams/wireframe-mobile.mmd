@@ -1,0 +1,31 @@
+%% Low-fidelity mobile wireframe (375px width), single column, collapsible menu
+graph TD
+  subgraph Header["Header (375px)"]
+    direction LR
+    LOGO["Name"] --- MENU["[menu icon] data-testid=menu"]
+  end
+  subgraph MenuOpen["Menu panel (opens on tap)"]
+    direction TB
+    NAVLIST["Nav links, stacked"]
+    LANGROW["[KK] [RU] [EN]"]
+  end
+  subgraph Hero["Intro (stacked)"]
+    direction TB
+    PHOTO["Profile photo (full width)"]
+    TEXT["Short intro text"]
+  end
+  subgraph Main["Main content (single column, full-width cards)"]
+    direction TB
+    EDU["Education timeline"]
+    SUB["Subjects list"]
+    ACT["Activities list"]
+    PRJ["Project card"]
+    PLN["Plans text"]
+  end
+  subgraph Footer["Footer (stacked)"]
+    direction TB
+    CONTACT["Contact: email"]
+    PRIVACY["Privacy statement"]
+  end
+  Header --> MenuOpen
+  Header --> Hero --> Main --> Footer

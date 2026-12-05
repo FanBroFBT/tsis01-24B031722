@@ -44,10 +44,11 @@ files, which keeps the project within InfinityFree's free static-hosting tier.
      never risks the three language versions drifting out of sync (directly supports NFR-07
      maintainability and FR-11 translation parity).
 
-3. **Heroicons (MIT) instead of a full icon-font framework** (e.g. Font Awesome) for section icons.
-   - *Trade-off accepted:* a slightly smaller icon selection than a large commercial icon font.
-   - *Benefit:* simpler licensing (MIT, no attribution file required beyond `LICENSES.md`), and only the
-     handful of SVG icons actually used are shipped, keeping the page lightweight (supports NFR-06).
+3. **A handful of custom-drawn inline SVG icons** instead of a third-party icon font or icon library.
+   - *Trade-off accepted:* fewer icons to choose from than a large commercial set, and no fallback if more
+     icon styles are needed later.
+   - *Benefit:* no external license to track, no extra HTTP request or font file, and the plain, minimal
+     visual style fits a formal academic submission (keeps the page lightweight, supports NFR-06).
 
 ## Checkpoint log
 - **Checkpoint #02 (design approval):** sitemap, wireframes, UML diagrams and the multilingual plan above

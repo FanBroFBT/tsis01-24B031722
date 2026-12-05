@@ -5,7 +5,7 @@
 | Section (`data-section`) | Content | Source |
 | --- | --- | --- |
 | intro | Short personal introduction, name, current status (KBTU student), language selector | Written by student, translated for kk/ru/en |
-| education | NIS (grades 7-9), School-Gymnasium No. 172 (graduated with a Blue Diploma), KBTU (current studies) | Student-provided facts |
+| education | NIS (grades 7-9), School-Gymnasium No. 172, KBTU (current studies) | Student-provided facts |
 | subjects | Web Development, OOP, Cybersecurity, Algorithms and Data Structures, Game Design | Student-provided list of completed KBTU courses |
 | activities | Anime dubbing, okarina playing, table tennis, mountain hiking | Student-provided hobby list |
 | projects | fit-slot-gym (Basics of Information Systems course project), link to GitHub repo | Student-provided, own prior work |
@@ -18,7 +18,7 @@
 | Item | Source | Owner | License |
 | --- | --- | --- | --- |
 | Profile photo | Student's own photograph | Rollan Buzhigitov | All rights reserved - personal use on this site only |
-| Section/navigation icons | Heroicons (heroicons.com) | Tailwind Labs | MIT License |
+| Section/navigation icons | Custom-made simple SVG icons, drawn for this project | Rollan Buzhigitov | Original work, no external license needed |
 | Web font (if used) | Google Fonts | Respective type foundries | SIL Open Font License |
 | fit-slot-gym project reference | https://github.com/FanBroFBT/fit-slot-gym | Rollan Buzhigitov (own prior coursework) | Referenced by link only, not copied into this repo |
 
@@ -30,7 +30,7 @@
 | --- | --- | --- |
 | Full name | Public | Needed for identification of the author/student |
 | KBTU, major area of interest (Game Dev) | Public | Relevant professional/academic context |
-| NIS and School-Gymnasium No. 172, Blue Diploma | Public | General education background, not sensitive |
+| NIS and School-Gymnasium No. 172 | Public | General education background, not sensitive |
 | Completed course names | Public | Demonstrates skills, not sensitive |
 | Hobbies (dubbing, okarina, table tennis, hiking) | Public | Personal interests the student is comfortable sharing |
 | fit-slot-gym project + GitHub link | Public | Already a public repository, created by the student |

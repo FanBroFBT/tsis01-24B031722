@@ -1,7 +1,7 @@
 id,type,parent,text,priority,iteration
 FR-01,FR,,Visitor can switch the site language between Kazakh, Russian and English from every main page,high,1
 FR-02,FR,,Visitor can view a home/intro page with a short personal introduction and the language selector,high,1
-FR-03,FR,,Visitor can view an education section describing NIS (grades 7-9), School-Gymnasium No. 172 (graduated with a Blue Diploma) and current studies at KBTU,high,1
+FR-03,FR,,Visitor can view an education section describing NIS (grades 7-9), School-Gymnasium No. 172 and current studies at KBTU,high,1
 FR-04,FR,,Visitor can view a subjects section listing completed KBTU courses: Web Development, OOP, Cybersecurity, Algorithms and Data Structures, Game Design,high,1
 FR-05,FR,,Visitor can view a hobbies/activities section covering anime dubbing, playing the okarina, table tennis and mountain hiking,medium,1
 FR-06,FR,,Visitor can view a projects section describing the fit-slot-gym project with a link to its public GitHub repository,high,1

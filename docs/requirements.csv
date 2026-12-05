@@ -1,1 +1,35 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch the site language between Kazakh, Russian and English from every main page,high,1
+FR-02,FR,,Visitor can view a home/intro page with a short personal introduction and the language selector,high,1
+FR-03,FR,,Visitor can view an education section describing NIS (grades 7-9), School-Gymnasium No. 172 (graduated with a Blue Diploma) and current studies at KBTU,high,1
+FR-04,FR,,Visitor can view a subjects section listing completed KBTU courses: Web Development, OOP, Cybersecurity, Algorithms and Data Structures, Game Design,high,1
+FR-05,FR,,Visitor can view a hobbies/activities section covering anime dubbing, playing the okarina, table tennis and mountain hiking,medium,1
+FR-06,FR,,Visitor can view a projects section describing the fit-slot-gym project with a link to its public GitHub repository,high,1
+FR-07,FR,,Visitor can view a future plans section stating the goal of becoming a Game Development specialist,medium,1
+FR-08,FR,,Visitor can find a contact section with an email address and a short privacy statement,high,1
+FR-09,FR,,Visitor can open and use a mobile navigation menu that exposes the same language switch and sections as desktop,high,2
+FR-10,FR,,Visitor sees consistent navigation labels and page titles across all three languages,medium,2
+FR-11,FR,,Visitor can view the site without encountering placeholder or untranslated text in any of the three languages,high,2
+NFR-01,NFR,,"Responsiveness: every page renders without horizontal scrolling at 375px width and scales correctly up to desktop widths",high,1
+NFR-02,NFR,,"Usability: a visitor can reach any main section from any page in at most 2 clicks, with consistent terminology across languages",high,1
+NFR-03,NFR,,"Accessibility: all images carry descriptive alt text, headings follow a logical order, and color contrast meets WCAG AA for body text",high,1
+NFR-04,NFR,,"Privacy: the site publishes no phone number, home address, grades or private documents; only information the student approved as public is shown",high,1
+NFR-05,NFR,,"Security: the public site is served only over HTTPS, and the repository contains no passwords, tokens or test credentials",high,1
+NFR-06,NFR,,"Performance: each page's HTML/CSS/JS payload stays under 500KB uncompressed so pages load quickly on a typical mobile connection",medium,2
+NFR-07,NFR,,"Maintainability: HTML markup, CSS styling and JavaScript behaviour are kept in separate files with clear naming so content can be updated without touching layout code",medium,2
+US-01,US,FR-01,"As a visitor, I want to switch the page to Russian, so that I can read the content in my preferred language",high,1
+AC-01,AC,US-01,"Given the home page in any language, When I click the RU language button, Then all visible text switches to Russian and <html lang=""ru""> is set",high,1
+US-02,US,FR-03,"As a visitor, I want to see Rollan's education background, so that I understand his academic path before KBTU",high,1
+AC-02,AC,US-02,"Given the education section, When I open it, Then I see NIS, School-Gymnasium No. 172 and KBTU listed in order with no missing years",high,1
+US-03,US,FR-06,"As a visitor, I want to see Rollan's projects, so that I can evaluate his practical engineering skills",high,1
+AC-03,AC,US-03,"Given the projects section, When I open it, Then I see the fit-slot-gym project description and a working HTTPS link to its GitHub repository",high,1
+US-04,US,FR-05,"As a visitor, I want to learn about Rollan's hobbies, so that I get a sense of his personality beyond academics",medium,1
+AC-04,AC,US-04,"Given the activities section, When I open it, Then I see anime dubbing, okarina playing, table tennis and hiking listed with a short description each",medium,1
+US-05,US,FR-08,"As a visitor, I want to find a way to contact Rollan, so that I can reach out for professional opportunities",high,1
+AC-05,AC,US-05,"Given the contact section, When I open it, Then I see an email address and a short privacy statement with no other personal identifiers",high,1
+US-06,US,FR-07,"As a visitor, I want to see Rollan's future plans, so that I understand his career direction",medium,1
+AC-06,AC,US-06,"Given the plans section, When I open it, Then I see a statement about pursuing a career in Game Development",medium,1
+US-07,US,FR-09,"As a mobile visitor, I want a working navigation menu on a small screen, so that I can browse the site comfortably on my phone",high,2
+AC-07,AC,US-07,"Given a 375px wide viewport, When I tap the menu button, Then the navigation and language buttons open without causing horizontal scrolling",high,2
+US-08,US,FR-11,"As a visitor, I want every language version to be fully translated, so that I never see placeholder text",high,2
+AC-08,AC,US-08,"Given any of the three languages is selected, When I browse every main section, Then no English placeholder or lorem-ipsum text appears in kk or ru pages",high,2

@@ -1,0 +1,18 @@
+EXACT INITIAL PROMPT (T4 - vibe-coded implementation)
+======================================================
+Sent to Claude after the requirements (T1), content/privacy review (T2) and design/UML (T3)
+documents had already been drafted and approved, instructing the AI coding assistant to build
+the first version of the actual website:
+
+"вайбовое под геймдизайн не надо так как это учебный проект а преподаватель очень строгий
+фотографию не нашел к сожелению"
+
+(Translation: "no gamer-style vibe is needed since this is an academic project and the teacher
+is very strict; I couldn't find a photo, unfortunately.")
+
+This single instruction set two binding constraints for the first generated version of the site:
+1. A strict, non-"gamer" academic visual style (navy/graphite palette, no gaming aesthetic).
+2. No profile photo (replaced with a simple initials avatar, "RB").
+
+See ai/exchange-02.md for the full exchange record (prompt summary, complete response, problems
+found, changes made, verification sources).

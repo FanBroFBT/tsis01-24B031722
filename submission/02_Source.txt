@@ -1,2 +1,6 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/FanBroFBT/tsis01-24B031722
+Release tag: v1.0
+Commit SHA (v1.0): 18d7f33d0a9b9d480266cf37f88ea5285aba682d
+
+Vibe-coding platform: Claude
+Vibe platform project: N/A - Claude was used via the claude.ai chat interface, which (unlike Bolt.new, v0, etc.) does not generate a separate public hosted-project link. All AI exchanges are logged in ai/exchange-01.md through exchange-06.md in the repository above.
